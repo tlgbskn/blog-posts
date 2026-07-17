@@ -1,7 +1,7 @@
 ---
-title: Why AI Projects Fail: Lessons from Mission-Critical Planning
+title: "Why AI Projects Fail: Lessons from Mission-Critical Planning"
 date: 2026-07-16
-summary: Most AI initiatives don't fail because of technology. They fail before the first line of code — in unclear goals, weak planning, and poor alignment. Here is what mission-critical planning teaches us about getting it right.
+summary: "Most AI initiatives don't fail because of technology. They fail before the first line of code — in unclear goals, weak planning, and poor alignment. Here is what mission-critical planning teaches us about getting it right."
 ---
 
 Every week, another organization announces an ambitious AI initiative. And every quarter, research firms publish the same uncomfortable statistic: most of these initiatives never deliver measurable value.
